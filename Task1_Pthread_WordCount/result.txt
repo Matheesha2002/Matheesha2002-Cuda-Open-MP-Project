@@ -1,0 +1,30 @@
+Word Occurrence Counting using Pthread
+Total Words: 32
+Threads Used: 4
+--------------------------------------
+Word                 Frequency
+--------------------------------------
+allows               1
+can                  1
+computing            3
+counts               1
+high                 2
+important            1
+improve              1
+is                   1
+multiple             1
+occurrence           1
+parallel             1
+performance          3
+process              1
+pthread              2
+systems              1
+task                 1
+this                 1
+threads              3
+to                   1
+use                  1
+uses                 1
+using                1
+word                 1
+words                1

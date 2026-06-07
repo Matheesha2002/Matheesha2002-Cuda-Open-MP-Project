@@ -1,0 +1,65 @@
+Multiple Matrix Operations using OpenMP
+Input File: 6CS005_HPC_Assignment/Task2_OpenMP_MatrixOperations/matrices.txt
+Requested Threads: 4
+
+========================================
+Pair 1
+Matrix A Size: 2,2
+Matrix B Size: 2,2
+========================================
+
+Addition - 2,2
+6.00,2.00
+10.00,12.00
+
+Subtraction - 2,2
+-4.00,2.00
+-4.00,-4.00
+
+Element Multiplication - 2,2
+5.00,0.00
+21.00,32.00
+
+Element Division - 2,2
+0.20,NaN
+0.43,0.50
+
+Transpose of A - 2,2
+1.00,3.00
+2.00,4.00
+
+Transpose of B - 2,2
+5.00,7.00
+0.00,8.00
+
+Matrix Multiplication - 2,2
+19.00,16.00
+43.00,32.00
+
+========================================
+Pair 2
+Matrix A Size: 2,3
+Matrix B Size: 3,2
+========================================
+
+Addition cannot be done (shapes differ).
+
+Subtraction cannot be done (shapes differ).
+
+Element-by-element multiplication cannot be done (shapes differ).
+
+Element-by-element division cannot be done (shapes differ).
+
+Transpose of A - 3,2
+1.00,4.00
+2.00,5.00
+3.00,6.00
+
+Transpose of B - 2,3
+7.00,9.00,11.00
+8.00,10.00,12.00
+
+Matrix Multiplication - 2,2
+58.00,64.00
+139.00,154.00
+

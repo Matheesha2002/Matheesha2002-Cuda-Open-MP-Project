@@ -1,0 +1,6 @@
+High performance computing is important.
+Computing uses threads.
+Threads can improve performance.
+High performance systems use parallel computing.
+This task counts word occurrence using pthread.
+Pthread allows multiple threads to process words.
